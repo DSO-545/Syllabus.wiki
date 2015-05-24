@@ -1,0 +1,6 @@
+# Course Description
+
+Statistical computing and data visualization are increasingly important and necessary aspects of a data analyst job. Whether they are dealing with small, big, structured or unstructured data, data analysts are expected to be able to access data from various sources, apply the latest statistical methodologies, and communicate their findings to others in novel visualizations. 
+  
+In this course, students will learn how to make sense of data, and not the specifics of modeling. The course starts with statistical computing, and students will gain experience with a programming language called R (http://cran.r-project.org), a GNU-license statistical package. They will learn the practice of data cleaning, reshaping of data, basic tabulations, and aggregations in order to be able to produce high quality visualizations. 
+Then, the course proceeds with graphics that are critical elements of modern data analysis and presentation. From initial exploration of a data set to the final presentation of results to the end user, statistical graphics play a very vital role in shaping our understanding of our data. Through proper use of graphics, we can make critical discoveries, and communicate them clearly. Conversely, poor use or misuse of graphics can seriously mislead (by accident or design). 
